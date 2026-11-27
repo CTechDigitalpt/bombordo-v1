@@ -1,0 +1,126 @@
+{
+  "bacalhau_bras": {
+    "price": 14.00,
+    "name": { "en": "Bacalhau à Brás", "pt": "Bacalhau à Brás" }
+  },
+  "francesinha": {
+    "price": 13.50,
+    "name": { "en": "Francesinha", "pt": "Francesinha" }
+  },
+  "cozido_portugues": {
+    "price": 15.00,
+    "name": { "en": "Cozido à Portuguesa", "pt": "Cozido à Portuguesa" }
+  },
+  "arroz_pato": {
+    "price": 16.00,
+    "name": { "en": "Arroz de Pato", "pt": "Arroz de Pato" }
+  },
+  "tuna_sandwich": {
+    "price": 6.50,
+    "name": { "en": "Classic Tuna Sandwich", "pt": "Sanduíche de Atum Clássico" }
+  },
+  "chicken_club": {
+    "price": 7.50,
+    "name": { "en": "Chicken Club", "pt": "Clube de Frango" }
+  },
+  "veggie_wrap": {
+    "price": 5.50,
+    "name": { "en": "Veggie Wrap", "pt": "Wrap Vegetariano" }
+  },
+  "blt_sandwich": {
+    "price": 6.00,
+    "name": { "en": "BLT Sandwich", "pt": "Sanduíche BLT" }
+  },
+  "bombordo_burger": {
+    "price": 9.90,
+    "name": { "en": "Bombordo Burger", "pt": "Hambúrguer Bombordo" }
+  },
+  "double_cheese": {
+    "price": 11.50,
+    "name": { "en": "Double Cheese", "pt": "Duplo Queijo" }
+  },
+  "bacon_burger": {
+    "price": 10.50,
+    "name": { "en": "Bacon Burger", "pt": "Hambúrguer de Bacon" }
+  },
+  "veggie_burger": {
+    "price": 8.50,
+    "name": { "en": "Veggie Burger", "pt": "Hambúrguer Vegetariano" }
+  },
+  "full_breakfast": {
+    "price": 8.00,
+    "name": { "en": "Full Breakfast", "pt": "Pequeno-almoço Completo" }
+  },
+  "avocado_toast": {
+    "price": 6.80,
+    "name": { "en": "Avocado Toast", "pt": "Torrada de Abacate" }
+  },
+  "pancakes": {
+    "price": 7.00,
+    "name": { "en": "Pancakes", "pt": "Panquecas" }
+  },
+  "grilled_shrimp": {
+    "price": 12.00,
+    "name": { "en": "Grilled Shrimp", "pt": "Camarão Grelhado" }
+  },
+  "fish_tacos": {
+    "price": 10.00,
+    "name": { "en": "Fish Tacos", "pt": "Tacos de Peixe" }
+  },
+  "clam_chowder": {
+    "price": 9.00,
+    "name": { "en": "Clam Chowder", "pt": "Sopa de Amêijoas" }
+  },
+  "grilled_salmon": {
+    "price": 13.00,
+    "name": { "en": "Grilled Salmon", "pt": "Salmão Grelhado" }
+  },
+  "fries": {
+    "price": 3.50,
+    "name": { "en": "French Fries", "pt": "Batatas Fritas" }
+  },
+  "onion_rings": {
+    "price": 4.00,
+    "name": { "en": "Onion Rings", "pt": "Anéis de Cebola" }
+  },
+  "coleslaw": {
+    "price": 3.00,
+    "name": { "en": "Coleslaw", "pt": "Salada de Repolho" }
+  },
+  "sweet_potato_fries": {
+    "price": 4.50,
+    "name": { "en": "Sweet Potato Fries", "pt": "Batatas Doces Fritas" }
+  },
+  "soft_drinks": {
+    "price": 2.50,
+    "name": { "en": "Soft Drinks", "pt": "Refrigerantes" }
+  },
+  "coffee": {
+    "price": 2.00,
+    "name": { "en": "Coffee", "pt": "Café" }
+  },
+  "fresh_juice": {
+    "price": 3.00,
+    "name": { "en": "Fresh Juice", "pt": "Sumo Fresco" }
+  },
+  "beer": {
+    "price": 4.00,
+    "name": { "en": "Beer", "pt": "Cerveja" }
+  },
+  "ginjinha": {
+    "price": 5.00,
+    "name": { "en": "Ginjinha", "pt": "Ginjinha" }
+  },
+  "vinho_verde": {
+    "price": 6.50,
+    "name": { "en": "Vinho Verde", "pt": "Vinho Verde" }
+  },
+  "sangria_portuguesa": {
+    "price": 7.00,
+    "name": { "en": "Sangria Portuguesa", "pt": "Sangria Portuguesa" }
+  },
+  "porto_tawny": {
+    "price": 8.50,
+    "name": { "en": "Tawny Porto", "pt": "Tawny Porto" }
+  }
+}

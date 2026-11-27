@@ -1,0 +1,17 @@
+{
+  "baseSpinMs": 4200,
+  "delayFactor": 1200,
+  "prizes": [
+    { "name": { "en": "Free Coke ✓", "pt": "Coca grátis ✓" } },
+    { "name": { "en": "Free Fries ✓", "pt": "Batatas fritas grátis ✓" } },
+    { "name": { "en": "5% Discount ✓", "pt": "5% de desconto ✓" } },
+    { "name": { "en": "Nothing Sorry", "pt": "Nada qu Pena" } },
+    { "name": { "en": "One Sticker Pack ✓", "pt": "Um pacote de autocolantes ✓" } },
+    { "name": { "en": "Another Try ✓", "pt": "Tenta outra vez ✓" } },
+    { "name": { "en": "One Free Dessert ✓", "pt": "Uma sobremesa grátis ✓" } },
+    { "name": { "en": "10% Discount ✓", "pt": "10% de desconto ✓" } },
+    { "name": { "en": "BomBordo Mug ✓", "pt": "Caneca BomBordo ✓" } },
+    { "name": { "en": "Exclusive T-Shirt ✓", "pt": "T-shirt exclusiva ✓" } },
+    { "name": { "en": "One Local Beer ✓", "pt": "Uma cerveja local ✓" } }
+  ]
+}

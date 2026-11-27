@@ -1,0 +1,488 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Bombordo</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/menu-styles.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="icon" href="images/logo/wheel-spin-white.png"> 
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <img src="images/logo/logo-text.webp" alt="Bombordo" class="logo-text">
+    <img src="images/logo/logo-wheel.webp" alt="" class="logo-wheel">
+  </div>
+
+  <nav class="desktop-nav">
+    <ul>
+      <li><a href="inicio-pt.html">Start</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Gallery</a></li>
+      <li><a href="#contato">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-actions">
+    <div class="language-switcher">
+      <button id="languageToggle" class="language-btn">EN ▾</button>
+
+      <div id="languageMenu" class="language-menu">
+        <a href="menu-pt.html" data-lang="pt">PT</a>
+        <a href="menu-en.html" data-lang="en">EN</a>
+      </div>
+    </div>
+
+    <button class="btn-primary">Order now</button>
+  </div>
+
+  <button class="mobile-menu-toggle" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu">
+  <ul>
+    <li><a href="inicio-pt.html">Inicio</a></li>
+    <li><a href="#">Sobre</a></li>
+    <li><a href="#">Galeria</a></li>
+    <li><a href="#contato">Contato</a></li>
+    <li class="mobile-language">
+      <div class="language-switcher">
+        <button id="mobileLanguageToggle" class="language-btn">PT ▾</button>
+
+        <div id="mobileLanguageMenu" class="language-menu">
+          <a href="inicio-pt.html" data-lang="pt">PT</a>
+          <a href="index-en.html" data-lang="en">EN</a>
+        </div>
+      </div>
+    </li>
+    <li class="mobile-order">
+      <button class="btn-primary">Enconmeda Agora</button>
+    </li>
+  </ul>
+</div>
+
+<!-- PAGE TITLE -->
+<section class="menu">
+  <h2>Our Menu</h2>
+</section>
+
+<!-- MENU NAVIGATION -->
+<div class="menu-nav">
+  <button class="menu-nav-btn" data-section="specialities">Portuguese Specialties</button>
+  <button class="menu-nav-btn" data-section="sandwiches">Sandwiches</button>
+  <button class="menu-nav-btn" data-section="burgers">Hamburgers</button>
+  <button class="menu-nav-btn" data-section="breakfast">Breakfast</button>
+  <button class="menu-nav-btn" data-section="seafood">Fruit of the Sea</button>
+  <button class="menu-nav-btn" data-section="sides">Follow-ups</button>
+  <button class="menu-nav-btn" data-section="drinks">Drinks</button>
+</div>
+
+<!-- SPECIALITIES -->
+<section id="specialities" class="menu-section">
+  <h2>Portuguese Specialties</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/bacalhau-a-bras.png" alt="Codfish to Brás">
+      <div class="menu-card-content">
+        <h3>Codfish to Brás</h3>
+        <p>Salty cod with eggs, potatoes and onions.</p>
+        <p class="price" data-key="bacalhau_bras">€14.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/francesinha.png" alt="Francesinha">
+      <div class="menu-card-content">
+        <h3>Francesinha</h3>
+        <p>Sandwich with meats, cheese and special sauce.</p>
+        <p class="price" data-key="francesinha">€13.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/cozido.png" alt="Cooked to the Portuguese">
+      <div class="menu-card-content">
+        <h3>Cooked to the Portuguese</h3>
+        <p>Traditional Portuguese stew with meats and vegetables.</p>
+        <p class="price" data-key="cozido_portugues">€15.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/arroz-do-pato.png" alt="Duck Rice">
+      <div class="menu-card-content">
+        <h3>Duck Rice</h3>
+        <p>Duck rice with duck meat and spices.</p>
+        <p class="price" data-key="arroz_pato">€16.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SANDWICHES -->
+<section id="sandwiches" class="menu-section">
+  <h2>Sandwiches</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/sandwiches.jpg" alt="Classic tuna sandwich">
+      <div class="menu-card-content">
+        <h3>Classic tuna sandwich</h3>
+        <p>Fresh tuna, lettuce, tomatoes and home sauce.</p>
+        <p class="price" data-key="tuna_sandwich">€6.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/clube-do-frango.png" alt="Chicken Club">
+      <div class="menu-card-content">
+        <h3>Chicken Club</h3>
+        <p>Grilled chicken, bacon, lettuce, tomato.</p>
+        <p class="price" data-key="chicken_club">€7.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/sandwiches.jpg" alt="Veggie Wrap">
+      <div class="menu-card-content">
+        <h3>Veggie Wrap</h3>
+        <p>Lettuce, tomatoes, cucumbers, hummus.</p>
+        <p class="price" data-key="veggie_wrap">€5,50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/sandwiches.jpg" alt="BLT sandwich">
+      <div class="menu-card-content">
+        <h3>BLT sandwich</h3>
+        <p>Bacon, lettuce, tomatoes, mayonnaise.</p>
+        <p class="price" data-key="blt_sandwich">€6.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BURGERS -->
+<section id="burgers" class="menu-section">
+  <h2>Hamburgers</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/burgers.webp" alt="Bombordo Burger">
+      <div class="menu-card-content">
+        <h3>Bombordo Hamburger</h3>
+        <p>Beef, cheddar, caramelized onion, home sauce.</p>
+        <p class="price" data-key="bombordo_burger">€9.90</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/burgers.webp" alt="Double Cheese Burger">
+      <div class="menu-card-content">
+        <h3>Double Cheese</h3>
+        <p>Double meat, double cheese, pickles.</p>
+        <p class="price" data-key="double_cheese">€11.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/burgers.webp" alt="Bacon Burger">
+      <div class="menu-card-content">
+        <h3>Bacon Burger</h3>
+        <p>Beef patty, bacon, cheese, BBQ sauce.</p>
+        <p class="price" data-key="bacon_burger">€10.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/burgers.webp" alt="Veggie Burger">
+      <div class="menu-card-content">
+        <h3>Veggie Burger</h3>
+        <p>Plant-based patty, lettuce, tomato, vegan mayo.</p>
+        <p class="price" data-key="veggie_burger">€8.50</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BREAKFAST -->
+<section id="breakfast" class="menu-section">
+  <h2>Breakfast</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/breakfast.jpg" alt="Full Breakfast">
+      <div class="menu-card-content">
+        <h3>Full Breakfast</h3>
+        <p>Eggs, toast, bacon, sausage, and coffee.</p>
+        <p class="price" data-key="full_breakfast">€8.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/breakfast.jpg" alt="Avocado Toast">
+      <div class="menu-card-content">
+        <h3>Avocado Toast</h3>
+        <p>Smashed avocado, poached egg, sourdough bread.</p>
+        <p class="price" data-key="avocado_toast">€6.80</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/breakfast.jpg" alt="Pancakes">
+      <div class="menu-card-content">
+        <h3>Pancakes</h3>
+        <p>Fluffy pancakes with maple syrup.</p>
+        <p class="price" data-key="pancakes">€7.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/breakfast.jpg" alt="Avocado Toast">
+      <div class="menu-card-content">
+        <h3>Avocado Toast</h3>
+        <p>Smashed avocado, poached egg, sourdough bread.</p>
+        <p class="price" data-key="avocado_toast">€6.80</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SEAFOOD -->
+<section id="seafood" class="menu-section">
+  <h2>Seafood</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/seafood.webp" alt="Grilled Shrimp">
+      <div class="menu-card-content">
+        <h3>Grilled Shrimp</h3>
+        <p>Fresh shrimp with garlic butter.</p>
+        <p class="price" data-key="grilled_shrimp">€12.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/seafood.webp" alt="Fish Tacos">
+      <div class="menu-card-content">
+        <h3>Fish Tacos</h3>
+        <p>Grilled fish, cabbage slaw, lime crema.</p>
+        <p class="price" data-key="fish_tacos">€10.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/seafood.webp" alt="Clam Chowder">
+      <div class="menu-card-content">
+        <h3>Clam Chowder</h3>
+        <p>Creamy soup with clams, potatoes, bacon.</p>
+        <p class="price" data-key="clam_chowder">€9.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/seafood.webp" alt="Grilled Salmon">
+      <div class="menu-card-content">
+        <h3>Grilled Salmon</h3>
+        <p>Fresh salmon with lemon herb seasoning.</p>
+        <p class="price" data-key="grilled_salmon">€13.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIDES -->
+<section id="sides" class="menu-section">
+  <h2>Sides</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/sides.webp" alt="French Fries">
+      <div class="menu-card-content">
+        <h3>French Fries</h3>
+        <p>Crispy golden fries.</p>
+        <p class="price" data-key="fries">€3.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/sides.webp" alt="Onion Rings">
+      <div class="menu-card-content">
+        <h3>Onion Rings</h3>
+        <p>Crispy battered onion rings.</p>
+        <p class="price" data-key="onion_rings">€4.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/sides.webp" alt="Coleslaw">
+      <div class="menu-card-content">
+        <h3>Coleslaw</h3>
+        <p>Creamy cabbage slaw.</p>
+        <p class="price" data-key="coleslaw">€3.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/sides.webp" alt="Sweet Potato Fries">
+      <div class="menu-card-content">
+        <h3>Sweet Potato Fries</h3>
+        <p>Crispy sweet potato fries.</p>
+        <p class="price" data-key="sweet_potato_fries">€4.50</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DRINKS -->
+<section id="drinks" class="menu-section">
+  <h2>Drinks</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Soft Drinks">
+      <div class="menu-card-content">
+        <h3>Soft Drinks</h3>
+        <p>Coke, Sprite, Fanta.</p>
+        <p class="price" data-key="soft_drinks">€2.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Coffee">
+      <div class="menu-card-content">
+        <h3>Coffee</h3>
+        <p>Fresh brewed coffee.</p>
+        <p class="price" data-key="coffee">€2.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Fresh Juice">
+      <div class="menu-card-content">
+        <h3>Fresh Juice</h3>
+        <p>Orange, apple, or mixed.</p>
+        <p class="price" data-key="fresh_juice">€3.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Beer">
+      <div class="menu-card-content">
+        <h3>Beer</h3>
+        <p>Local craft beer on tap.</p>
+        <p class="price" data-key="beer">€4.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Ginjinha">
+      <div class="menu-card-content">
+        <h3>Ginjinha</h3>
+        <p>Licor tradicional português de cereja, servido bem frio.</p>
+        <p class="price" data-key="ginjinha">€5.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Vinho Verde">
+      <div class="menu-card-content">
+        <h3>Vinho Verde</h3>
+        <p>Vinho português leve e fresco com um toque de efervescência.</p>
+        <p class="price" data-key="vinho_verde">€6.50</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Sangria Portuguesa">
+      <div class="menu-card-content">
+        <h3>Sangria Portuguesa</h3>
+        <p>Ponche de vinho ao estilo português com frutas frescas e especiarias.</p>
+        <p class="price" data-key="sangria_portuguesa">€7.00</p>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="images/menu/drinks.webp" alt="Tawny Porto">
+      <div class="menu-card-content">
+        <h3>Tawny Porto</h3>
+        <p>Vinho generoso português de alta qualidade com sabor rico e suave.</p>
+        <p class="price" data-key="porto_tawny">€8.50</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMAGE MODAL -->
+<div id="imageModal" class="modal">
+  <div class="modal-container">
+    <img class="modal-content" id="modalImg">
+    <div class="modal-description" id="modalDescription"></div>
+    <span class="modal-close">×</span>
+  </div>
+</div>
+
+<!-- SCROLL TO MENU NAV BUTTON -->
+<button id="scrollToMenuNav" title="Voltar ao Menu de Navegação">↑</button>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-left">
+      <img src="images/logo/wheel-spin-white.webp" alt="BomBordo Logo" class="footer-logo">
+    </div>
+
+
+    <div class="footer-center">
+      <p>
+        <a href="https://www.google.com/maps?q=37.136566,-8.526641" target="_blank">
+          Estaleiros Marina de Portimão Doca Pesca, Parchal, Portugal
+        </a>
+      </p>
+
+      <p>Open Daily: 8:00 AM – 10:00 PM</p>
+
+      <p>
+        <a href="tel:+351123456789">+351 123 456 789</a>
+      </p>
+
+      <p>
+        <a href="https://www.bombordo-parchal.pt" target="_blank">www.bombordo-parchal.pt</a>
+      </p>
+    </div>
+    <div class="footer-right">
+      <a href="https://www.x.com/bombordo-parchal" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-x-twitter"></i>
+      </a><a href="https://www.instagram.com/bombordo-parchal" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/bombordo-parchal" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-youtube"></i></a>
+      <a href="https://www.tiktok.com/bombordo-parchal" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-tiktok"></i></a>
+      <a href="https://www.linkedin.com/bombordo-parchal" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-linkedin"></i></a>
+    </div>
+
+  </div>
+
+<footer id="contato" class="footer-bottom">
+  <p>© 2026 CtechDigital.com. All rights reserved.</p>
+
+    <a href="https://www.ctechdigital.com/development/" target="_blank" rel="noopener noreferrer">
+      Website templates
+    </a>
+  <p></p>
+
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/menu-btt.js"></script>
+<script src="js/language-button.js"></script>
+<script src="js/mobile-menu.js"></script>
+
+</footer></body></html>

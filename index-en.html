@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bombordo</title>
+<link rel="icon" href="images/logo/wheel-spin-white.png"> 
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0d4ea6;
+    overflow: hidden;
+  }
+
+  /* LOGO CONTAINER */
+  .splash-container {
+    position: relative;
+    text-align: center;
+    color: white;
+    animation: fadeIn 1s ease forwards;
+  }
+
+  /* LOGO TEXT IMAGE */
+  .logo-text {
+    height: clamp(50px, 10vw, 100px);
+    animation: zoomIn 2.5s ease forwards;
+  }
+
+  /* WHEEL */
+  .logo-wheel {
+    position: absolute;
+    left: 0%;
+    top: 37%;
+    transform: translate(-50%, -50%);
+    height: 80%;
+    animation: spin 2s ease-in-out;
+  }
+
+  /* TEXT BELOW */
+  .tagline {
+    margin-top: 15px;
+    font-size: clamp(14px, 2vw, 20px);
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 1s;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes zoomIn {
+    from {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1.8);
+      opacity: 1;
+    }
+  }
+
+  @keyframes spin {
+    from {
+      transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+      transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+
+</style>
+</head>
+
+<body>
+
+<div class="splash-container">
+  <img src="images/logo/logo-text.webp" class="logo-text" alt="Bombordo">
+  <img src="images/logo/wheel-spin-white.webp" class="logo-wheel" alt="">
+  <div class="tagline">Good Food. Great Moments.</div>
+</div>
+
+<script>
+  /* Redirect after 3 seconds */
+  setTimeout(() => {
+    window.location.href = "home-en.html";
+  }, 4000);
+</script>
+
+</body>
+</html>
